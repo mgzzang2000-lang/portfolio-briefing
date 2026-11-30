@@ -43,5 +43,30 @@
         "market_cap": 1453.0
       }
     ]
+  },
+  {
+    "time": "11:14:48",
+    "candidates": [
+      {
+        "code": "0175C0",
+        "name": "0175C0",
+        "price": 15630.0,
+        "stop_price": 15395.5,
+        "target_price": 16216.1,
+        "stoch_k": 81.8,
+        "stoch_d": 70.4,
+        "market_cap": 916.0
+      },
+      {
+        "code": "036540",
+        "name": "036540",
+        "price": 9050.0,
+        "stop_price": 8914.2,
+        "target_price": 9389.4,
+        "stoch_k": 94.5,
+        "stoch_d": 90.3,
+        "market_cap": 14884.0
+      }
+    ]
   }
 ]
