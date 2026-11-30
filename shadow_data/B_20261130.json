@@ -33,5 +33,30 @@
         "market_cap": 3663.0
       }
     ]
+  },
+  {
+    "time": "09:34:40",
+    "candidates": [
+      {
+        "code": "004100",
+        "name": "004100",
+        "price": 3260.0,
+        "drop_pct": 3.69,
+        "rsi": 42.4,
+        "stop_price": 3116.9,
+        "target_price": 3617.8,
+        "market_cap": 1195.0
+      },
+      {
+        "code": "042510",
+        "name": "042510",
+        "price": 19930.0,
+        "drop_pct": 2.78,
+        "rsi": 42.9,
+        "stop_price": 19780.2,
+        "target_price": 20304.5,
+        "market_cap": 2217.0
+      }
+    ]
   }
 ]
