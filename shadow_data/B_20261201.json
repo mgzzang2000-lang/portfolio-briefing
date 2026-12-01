@@ -168,5 +168,30 @@
         "market_cap": 7470.0
       }
     ]
+  },
+  {
+    "time": "15:08:00",
+    "candidates": [
+      {
+        "code": "471800",
+        "name": "471800",
+        "price": 12870.0,
+        "drop_pct": 2.05,
+        "rsi": 30.6,
+        "stop_price": 12807.2,
+        "target_price": 13027.0,
+        "market_cap": 1550.0
+      },
+      {
+        "code": "456010",
+        "name": "456010",
+        "price": 28700.0,
+        "drop_pct": 2.05,
+        "rsi": 59.6,
+        "stop_price": 28221.8,
+        "target_price": 29895.6,
+        "market_cap": 4141.0
+      }
+    ]
   }
 ]
