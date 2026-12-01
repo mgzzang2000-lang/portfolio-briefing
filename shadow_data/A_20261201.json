@@ -223,5 +223,30 @@
         "market_cap": 5572.0
       }
     ]
+  },
+  {
+    "time": "10:50:34",
+    "candidates": [
+      {
+        "code": "006360",
+        "name": "006360",
+        "price": 29400.0,
+        "base_high": 29300.0,
+        "stop_price": 28971.0,
+        "target_price": 30472.5,
+        "breakout_vol_ratio": 8.19,
+        "market_cap": 25247.0
+      },
+      {
+        "code": "104620",
+        "name": "104620",
+        "price": 4550.0,
+        "base_high": 4530.0,
+        "stop_price": 4480.5,
+        "target_price": 4723.7,
+        "breakout_vol_ratio": 6.44,
+        "market_cap": 762.0
+      }
+    ]
   }
 ]
