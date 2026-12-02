@@ -88,5 +88,30 @@
         "market_cap": 816.0
       }
     ]
+  },
+  {
+    "time": "12:05:17",
+    "candidates": [
+      {
+        "code": "225190",
+        "name": "225190",
+        "price": 5370.0,
+        "drop_pct": 3.24,
+        "rsi": 31.6,
+        "stop_price": 5324.7,
+        "target_price": 5483.3,
+        "market_cap": 757.0
+      },
+      {
+        "code": "001210",
+        "name": "001210",
+        "price": 7510.0,
+        "drop_pct": 2.72,
+        "rsi": 37.5,
+        "stop_price": 7422.6,
+        "target_price": 7728.6,
+        "market_cap": 960.0
+      }
+    ]
   }
 ]
