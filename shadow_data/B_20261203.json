@@ -23,5 +23,40 @@
         "market_cap": 3288.0
       }
     ]
+  },
+  {
+    "time": "09:36:56",
+    "candidates": [
+      {
+        "code": "456010",
+        "name": "456010",
+        "price": 30850.0,
+        "drop_pct": 3.59,
+        "rsi": 41.5,
+        "stop_price": 29970.0,
+        "target_price": 33050.0,
+        "market_cap": 4449.0
+      },
+      {
+        "code": "443670",
+        "name": "443670",
+        "price": 5740.0,
+        "drop_pct": 3.2,
+        "rsi": 35.9,
+        "stop_price": 5694.3,
+        "target_price": 5854.2,
+        "market_cap": 1361.0
+      },
+      {
+        "code": "321370",
+        "name": "321370",
+        "price": 1384.0,
+        "drop_pct": 2.4,
+        "rsi": 43.1,
+        "stop_price": 1373.6,
+        "target_price": 1409.9,
+        "market_cap": 980.0
+      }
+    ]
   }
 ]
