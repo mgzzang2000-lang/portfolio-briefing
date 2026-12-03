@@ -73,5 +73,30 @@
         "market_cap": 1981.0
       }
     ]
+  },
+  {
+    "time": "10:44:24",
+    "candidates": [
+      {
+        "code": "051630",
+        "name": "051630",
+        "price": 5330.0,
+        "drop_pct": 3.09,
+        "rsi": 41.9,
+        "stop_price": 5284.7,
+        "target_price": 5443.2,
+        "market_cap": 1124.0
+      },
+      {
+        "code": "439960",
+        "name": "439960",
+        "price": 6790.0,
+        "drop_pct": 2.3,
+        "rsi": 43.6,
+        "stop_price": 6633.4,
+        "target_price": 7181.6,
+        "market_cap": 2177.0
+      }
+    ]
   }
 ]
