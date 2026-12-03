@@ -33,5 +33,40 @@
         "market_cap": 26274.0
       }
     ]
+  },
+  {
+    "time": "09:35:55",
+    "candidates": [
+      {
+        "code": "104620",
+        "name": "104620",
+        "price": 4970.0,
+        "base_high": 4875.0,
+        "stop_price": 4770.2,
+        "target_price": 5469.4,
+        "breakout_vol_ratio": 6.92,
+        "market_cap": 835.0
+      },
+      {
+        "code": "0039P0",
+        "name": "0039P0",
+        "price": 10500.0,
+        "base_high": 10440.0,
+        "stop_price": 10099.9,
+        "target_price": 11500.3,
+        "breakout_vol_ratio": 5.24,
+        "market_cap": 2015.0
+      },
+      {
+        "code": "012200",
+        "name": "012200",
+        "price": 3265.0,
+        "base_high": 3255.0,
+        "stop_price": 3181.8,
+        "target_price": 3473.0,
+        "breakout_vol_ratio": 1.63,
+        "market_cap": 1164.0
+      }
+    ]
   }
 ]
