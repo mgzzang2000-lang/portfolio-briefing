@@ -68,5 +68,30 @@
         "market_cap": 2297.0
       }
     ]
+  },
+  {
+    "time": "11:32:54",
+    "candidates": [
+      {
+        "code": "001440",
+        "name": "001440",
+        "price": 24300.0,
+        "stop_price": 23935.5,
+        "target_price": 25211.2,
+        "stoch_k": 74.1,
+        "stoch_d": 43.5,
+        "market_cap": 47626.0
+      },
+      {
+        "code": "009830",
+        "name": "009830",
+        "price": 24550.0,
+        "stop_price": 24181.8,
+        "target_price": 25470.6,
+        "stoch_k": 100.0,
+        "stoch_d": 88.9,
+        "market_cap": 55211.0
+      }
+    ]
   }
 ]
