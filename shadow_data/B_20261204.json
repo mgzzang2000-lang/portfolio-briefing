@@ -238,5 +238,30 @@
         "market_cap": 1245.0
       }
     ]
+  },
+  {
+    "time": "13:31:02",
+    "candidates": [
+      {
+        "code": "030960",
+        "name": "030960",
+        "price": 5400.0,
+        "drop_pct": 5.1,
+        "rsi": 31.6,
+        "stop_price": 5334.7,
+        "target_price": 5563.4,
+        "market_cap": 863.0
+      },
+      {
+        "code": "225190",
+        "name": "225190",
+        "price": 5160.0,
+        "drop_pct": 2.82,
+        "rsi": 47.8,
+        "stop_price": 5104.9,
+        "target_price": 5297.8,
+        "market_cap": 729.0
+      }
+    ]
   }
 ]
