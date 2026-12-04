@@ -123,5 +123,30 @@
         "market_cap": 1112.0
       }
     ]
+  },
+  {
+    "time": "10:18:33",
+    "candidates": [
+      {
+        "code": "115500",
+        "name": "115500",
+        "price": 14600.0,
+        "drop_pct": 3.38,
+        "rsi": 41.4,
+        "stop_price": 14185.8,
+        "target_price": 15635.5,
+        "market_cap": 1766.0
+      },
+      {
+        "code": "003520",
+        "name": "003520",
+        "price": 605.0,
+        "drop_pct": 2.89,
+        "rsi": 21.4,
+        "stop_price": 602.4,
+        "target_price": 611.5,
+        "market_cap": 1107.0
+      }
+    ]
   }
 ]
