@@ -1,0 +1,404 @@
+{
+  "date": "20261204",
+  "spy_market_healthy": true,
+  "sector_ranking": [
+    {
+      "sector": "Health Care",
+      "avg_rel_strength_12w": 0.141
+    },
+    {
+      "sector": "Consumer Staples",
+      "avg_rel_strength_12w": 0.1153
+    },
+    {
+      "sector": "Utilities",
+      "avg_rel_strength_12w": 0.0932
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "avg_rel_strength_12w": 0.0858
+    },
+    {
+      "sector": "Industrials",
+      "avg_rel_strength_12w": 0.0807
+    },
+    {
+      "sector": "Real Estate",
+      "avg_rel_strength_12w": 0.0398
+    },
+    {
+      "sector": "Materials",
+      "avg_rel_strength_12w": 0.0392
+    },
+    {
+      "sector": "Financials",
+      "avg_rel_strength_12w": 0.0238
+    },
+    {
+      "sector": "Communication Services",
+      "avg_rel_strength_12w": 0.0094
+    },
+    {
+      "sector": "Energy",
+      "avg_rel_strength_12w": -0.0178
+    },
+    {
+      "sector": "Information Technology",
+      "avg_rel_strength_12w": -0.034
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "MRNA",
+      "sector": "Health Care",
+      "price": 239.6001,
+      "rel_strength_12w": 0.6998903049074789,
+      "stage2": true,
+      "atr": 39.25840000000001,
+      "avg_volume": 71367135.41666667
+    },
+    {
+      "symbol": "BIIB",
+      "sector": "Health Care",
+      "price": 294.165,
+      "rel_strength_12w": 0.3903166812483556,
+      "stage2": true,
+      "atr": 16.644128571428567,
+      "avg_volume": 5834340.75
+    },
+    {
+      "symbol": "CRL",
+      "sector": "Health Care",
+      "price": 365.62,
+      "rel_strength_12w": 0.34960498677528884,
+      "stage2": true,
+      "atr": 30.071849999999994,
+      "avg_volume": 5062481.833333333
+    },
+    {
+      "symbol": "AMGN",
+      "sector": "Health Care",
+      "price": 481.16,
+      "rel_strength_12w": 0.31075669548899354,
+      "stage2": true,
+      "atr": 30.29547857142857,
+      "avg_volume": 13935552.083333334
+    },
+    {
+      "symbol": "MAR",
+      "sector": "Consumer Discretionary",
+      "price": 425.71,
+      "rel_strength_12w": 0.3076071563552185,
+      "stage2": true,
+      "atr": 19.226714285714277,
+      "avg_volume": 7290695.333333333
+    },
+    {
+      "symbol": "REGN",
+      "sector": "Health Care",
+      "price": 993.48,
+      "rel_strength_12w": 0.3069178734183031,
+      "stage2": true,
+      "atr": 64.40893571428572,
+      "avg_volume": 4115091.4166666665
+    },
+    {
+      "symbol": "RVTY",
+      "sector": "Health Care",
+      "price": 156.83,
+      "rel_strength_12w": 0.29725806005865163,
+      "stage2": true,
+      "atr": 13.121714285714278,
+      "avg_volume": 8805844.75
+    },
+    {
+      "symbol": "MAS",
+      "sector": "Industrials",
+      "price": 86.25,
+      "rel_strength_12w": 0.29441057310404206,
+      "stage2": true,
+      "atr": 4.537814285714283,
+      "avg_volume": 10603847.333333334
+    },
+    {
+      "symbol": "VLTO",
+      "sector": "Industrials",
+      "price": 118.4,
+      "rel_strength_12w": 0.29388992491332955,
+      "stage2": true,
+      "atr": 5.071892857142861,
+      "avg_volume": 9608726.416666666
+    },
+    {
+      "symbol": "SWK",
+      "sector": "Industrials",
+      "price": 112.055,
+      "rel_strength_12w": 0.291312903033919,
+      "stage2": true,
+      "atr": 7.620021428571429,
+      "avg_volume": 8330598.416666667
+    },
+    {
+      "symbol": "LLY",
+      "sector": "Health Care",
+      "price": 1392.635,
+      "rel_strength_12w": 0.28387037208521293,
+      "stage2": true,
+      "atr": 87.11343571428573,
+      "avg_volume": 13061465.083333334
+    },
+    {
+      "symbol": "A",
+      "sector": "Health Care",
+      "price": 182.865,
+      "rel_strength_12w": 0.28022625096534415,
+      "stage2": true,
+      "atr": 10.927850000000003,
+      "avg_volume": 10732750.5
+    },
+    {
+      "symbol": "DD",
+      "sector": "Industrials",
+      "price": 157.225,
+      "rel_strength_12w": 0.27374361903385513,
+      "stage2": true,
+      "atr": 7.66471428571428,
+      "avg_volume": 5507649.416666667
+    },
+    {
+      "symbol": "ALLE",
+      "sector": "Industrials",
+      "price": 189.795,
+      "rel_strength_12w": 0.27331295579259085,
+      "stage2": true,
+      "atr": 9.7599,
+      "avg_volume": 4985413.5
+    },
+    {
+      "symbol": "DLTR",
+      "sector": "Consumer Staples",
+      "price": 146.12,
+      "rel_strength_12w": 0.2721776580437094,
+      "stage2": true,
+      "atr": 11.256428571428572,
+      "avg_volume": 11678971.333333334
+    },
+    {
+      "symbol": "EW",
+      "sector": "Health Care",
+      "price": 103.9725,
+      "rel_strength_12w": 0.2679936998825738,
+      "stage2": true,
+      "atr": 5.863214285714286,
+      "avg_volume": 19788314.25
+    },
+    {
+      "symbol": "HLT",
+      "sector": "Consumer Discretionary",
+      "price": 376.53,
+      "rel_strength_12w": 0.2653806459998418,
+      "stage2": true,
+      "atr": 12.026807142857137,
+      "avg_volume": 5712088.75
+    },
+    {
+      "symbol": "HAS",
+      "sector": "Consumer Discretionary",
+      "price": 112.12,
+      "rel_strength_12w": 0.26047375660702876,
+      "stage2": true,
+      "atr": 6.891964285714288,
+      "avg_volume": 10605583.916666666
+    },
+    {
+      "symbol": "LH",
+      "sector": "Health Care",
+      "price": 379.24,
+      "rel_strength_12w": 0.2529615745299847,
+      "stage2": true,
+      "atr": 17.74964285714285,
+      "avg_volume": 3566519.75
+    },
+    {
+      "symbol": "EL",
+      "sector": "Consumer Staples",
+      "price": 117.62,
+      "rel_strength_12w": 0.24673308310845643,
+      "stage2": true,
+      "atr": 8.493964285714284,
+      "avg_volume": 16268723.25
+    },
+    {
+      "symbol": "GILD",
+      "sector": "Health Care",
+      "price": 173.79,
+      "rel_strength_12w": 0.24488027898768516,
+      "stage2": true,
+      "atr": 9.59157142857143,
+      "avg_volume": 30245996.25
+    },
+    {
+      "symbol": "STE",
+      "sector": "Health Care",
+      "price": 254.085,
+      "rel_strength_12w": 0.24121957789331439,
+      "stage2": true,
+      "atr": 12.524999999999997,
+      "avg_volume": 3703721.8333333335
+    },
+    {
+      "symbol": "MCK",
+      "sector": "Health Care",
+      "price": 1060.25,
+      "rel_strength_12w": 0.23841971451898525,
+      "stage2": true,
+      "atr": 60.02355714285717,
+      "avg_volume": 3612152.25
+    },
+    {
+      "symbol": "BDX",
+      "sector": "Health Care",
+      "price": 213.67,
+      "rel_strength_12w": 0.23705968462140237,
+      "stage2": true,
+      "atr": 9.892321428571426,
+      "avg_volume": 8846559.333333334
+    },
+    {
+      "symbol": "VTRS",
+      "sector": "Health Care",
+      "price": 19.83,
+      "rel_strength_12w": 0.2367442540128155,
+      "stage2": true,
+      "atr": 1.1457285714285719,
+      "avg_volume": 45207690.083333336
+    },
+    {
+      "symbol": "CHD",
+      "sector": "Consumer Staples",
+      "price": 112.81,
+      "rel_strength_12w": 0.23384837636354994,
+      "stage2": true,
+      "atr": 5.070178571428572,
+      "avg_volume": 9484989.416666666
+    },
+    {
+      "symbol": "WAT",
+      "sector": "Health Care",
+      "price": 482.46,
+      "rel_strength_12w": 0.21716940950861452,
+      "stage2": true,
+      "atr": 27.73681428571428,
+      "avg_volume": 4419696.416666667
+    },
+    {
+      "symbol": "URI",
+      "sector": "Industrials",
+      "price": 1149.435,
+      "rel_strength_12w": 0.19773241881338066,
+      "stage2": true,
+      "atr": 97.56919999999998,
+      "avg_volume": 2596080.0833333335
+    },
+    {
+      "symbol": "ADP",
+      "sector": "Industrials",
+      "price": 311.425,
+      "rel_strength_12w": 0.19656133438942502,
+      "stage2": true,
+      "atr": 15.739000000000003,
+      "avg_volume": 10721543.75
+    },
+    {
+      "symbol": "DRI",
+      "sector": "Consumer Discretionary",
+      "price": 242.56,
+      "rel_strength_12w": 0.1913069667533216,
+      "stage2": true,
+      "atr": 12.621671428571426,
+      "avg_volume": 5261775.583333333
+    },
+    {
+      "symbol": "MMM",
+      "sector": "Industrials",
+      "price": 190.475,
+      "rel_strength_12w": 0.19025787304829778,
+      "stage2": true,
+      "atr": 9.386700000000001,
+      "avg_volume": 16568588.25
+    },
+    {
+      "symbol": "BBY",
+      "sector": "Consumer Discretionary",
+      "price": 104.81,
+      "rel_strength_12w": 0.18994915986349503,
+      "stage2": true,
+      "atr": 7.722485714285716,
+      "avg_volume": 15034615.833333334
+    },
+    {
+      "symbol": "TMO",
+      "sector": "Health Care",
+      "price": 702.94,
+      "rel_strength_12w": 0.18835480263495175,
+      "stage2": true,
+      "atr": 39.96332857142857,
+      "avg_volume": 10602081.0
+    },
+    {
+      "symbol": "CAH",
+      "sector": "Health Care",
+      "price": 268.215,
+      "rel_strength_12w": 0.17908666970200526,
+      "stage2": true,
+      "atr": 16.762328571428572,
+      "avg_volume": 8909396.166666666
+    },
+    {
+      "symbol": "TGT",
+      "sector": "Consumer Staples",
+      "price": 178.02,
+      "rel_strength_12w": 0.17805277356655602,
+      "stage2": true,
+      "atr": 9.228164285714287,
+      "avg_volume": 19879977.166666668
+    },
+    {
+      "symbol": "DHR",
+      "sector": "Health Care",
+      "price": 228.345,
+      "rel_strength_12w": 0.1765803572323852,
+      "stage2": true,
+      "atr": 13.545321428571425,
+      "avg_volume": 19621512.916666668
+    },
+    {
+      "symbol": "DGX",
+      "sector": "Health Care",
+      "price": 267.47,
+      "rel_strength_12w": 0.17372736113758291,
+      "stage2": true,
+      "atr": 12.505914285714283,
+      "avg_volume": 5030032.083333333
+    },
+    {
+      "symbol": "GWW",
+      "sector": "Industrials",
+      "price": 1447.38,
+      "rel_strength_12w": 0.16641963067847287,
+      "stage2": true,
+      "atr": 70.86601428571429,
+      "avg_volume": 1387308.6666666667
+    },
+    {
+      "symbol": "ZBH",
+      "sector": "Health Care",
+      "price": 105.2201,
+      "rel_strength_12w": 0.16112303979976939,
+      "stage2": true,
+      "atr": 6.971607142857145,
+      "avg_volume": 10976186.25
+    }
+  ],
+  "trend_exit_symbols": []
+}
