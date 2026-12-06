@@ -206,6 +206,48 @@ def _save_kakao_refresh_token(new_token):
         print("[카카오] 리프레시 토큰 자동 갱신·저장 완료")
     except Exception as e:
         print(f"[경고] 카카오 리프레시 토큰 저장 실패: {e}")
+        return
+    # .env가 있는 곳(오라클 서버)에서만 GitHub Secret도 같이 갱신
+    _sync_kakao_token_to_github(new_token)
+GITHUB_REPO = 'mgzzang2000-lang/portfolio-briefing'
+KAKAO_SYNC_PENDING = '.kakao_github_sync_pending'
+def _sync_kakao_token_to_github(new_token):
+    # [2026-12-06] 위 자동갱신은 서버 .env에만 저장돼서, GitHub Secret의
+    # KAKAO_REFRESH_TOKEN(6/27 등록)은 그대로 낡아 만료됨 → 아침/장중 브리핑
+    # 워크플로우가 11월 중순부터 매일 KOE322(expired_or_invalid_refresh_token)로
+    # 실패하고 실패 메일이 계속 옴. 서버가 새 토큰을 받을 때마다 GitHub Secret에도
+    # 넣어 두 곳이 같은 토큰을 쓰게 함. 실패하면 표시 파일을 남겨 다음 호출 때 재시도.
+    try:
+        from nacl import encoding, public
+        import base64
+        gh_token = None
+        with open(os.path.expanduser('~/.git-credentials'), encoding='utf-8') as f:
+            for line in f:
+                if '@github.com' in line and ':' in line:
+                    gh_token = line.split('://', 1)[1].split('@', 1)[0].split(':', 1)[1].strip()
+                    break
+        if not gh_token:
+            raise Exception("~/.git-credentials에 GitHub 토큰 없음")
+        h = {'Authorization': f'Bearer {gh_token}', 'Accept': 'application/vnd.github+json'}
+        api = f'https://api.github.com/repos/{GITHUB_REPO}/actions/secrets'
+        r = requests.get(f'{api}/public-key', headers=h, timeout=10)
+        r.raise_for_status()
+        key = r.json()
+        box = public.SealedBox(public.PublicKey(key['key'].encode(), encoding.Base64Encoder()))
+        enc = base64.b64encode(box.encrypt(new_token.encode())).decode()
+        r = requests.put(f'{api}/KAKAO_REFRESH_TOKEN', headers=h, timeout=10,
+                         json={'encrypted_value': enc, 'key_id': key['key_id']})
+        if r.status_code not in (201, 204):
+            raise Exception(f"HTTP {r.status_code}")
+        if os.path.exists(KAKAO_SYNC_PENDING):
+            os.remove(KAKAO_SYNC_PENDING)
+        print("[카카오] GitHub Secret 리프레시 토큰 동기화 완료")
+    except Exception as e:
+        print(f"[경고] GitHub Secret 카카오 토큰 동기화 실패(다음 호출 때 재시도): {e}")
+        try:
+            open(KAKAO_SYNC_PENDING, 'w').close()
+        except Exception:
+            pass
 def get_kakao_token():
     global KAKAO_REFRESH_TOKEN
     r = requests.post('https://kauth.kakao.com/oauth/token', data={
@@ -225,6 +267,8 @@ def get_kakao_token():
     if new_refresh and new_refresh != KAKAO_REFRESH_TOKEN:
         _save_kakao_refresh_token(new_refresh)
         KAKAO_REFRESH_TOKEN = new_refresh
+    elif os.path.exists(KAKAO_SYNC_PENDING):
+        _sync_kakao_token_to_github(KAKAO_REFRESH_TOKEN)
     return data['access_token']
 def send_kakao(kakao_token, msg):
     obj = json.dumps({
