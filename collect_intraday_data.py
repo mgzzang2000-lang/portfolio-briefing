@@ -342,9 +342,14 @@ def main():
     # 옛 섀도우C만 A로 승격 + 신규 섀도우B("낙폭과대 반등", 평균회귀 — A와 성격이
     # 다른 비교군으로 신설) 추가, 같은 날 이어서 신규 섀도우C("눌림목 분할매수")
     # 추가(shadow_scan.py [섀도우 C] 설명 참고) ──
+    # [2026-12-06] 섀도우A~D 중단 — 8/3~12/4 전체 재평가(A 1023건 -0.70%, B 803건 -0.76%,
+    # D 409건 -0.59%, 비용 후, 11월 이후 표본 외 구간도 전부 마이너스)로 더 쌓을 이유가 없음.
+    # 대신 장 마감 후 수급 데이터를 모으는 섀도우F(flow_collect.py, 오라클 cron) 신설.
+    # 1분봉·섀도우E 수집은 그대로. 다시 켜려면 True로.
+    SHADOW_AD_ENABLED = False
     shadow_codes = set()
     universe = None
-    if shadow_scan is not None:
+    if shadow_scan is not None and SHADOW_AD_ENABLED:
         try:
             universe = shadow_scan.get_universe(token)
         except Exception:
