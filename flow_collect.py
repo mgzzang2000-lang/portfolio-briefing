@@ -32,8 +32,9 @@ from shadow_scan import KST, get_kis_token, kis_get
 
 FLOW_DIR = os.path.expanduser("~/flow_data")
 MASTER_URLS = {
-    "KOSPI": ("https://new.real.download.dws.co.kr/common/master/kospi_code.mst.zip", 228),
-    "KOSDAQ": ("https://new.real.download.dws.co.kr/common/master/kosdaq_code.mst.zip", 222),
+    # KIS 공식 예제의 228/222는 줄바꿈 포함 길이 — splitlines()로 읽으므로 1씩 뺀다
+    "KOSPI": ("https://new.real.download.dws.co.kr/common/master/kospi_code.mst.zip", 227),
+    "KOSDAQ": ("https://new.real.download.dws.co.kr/common/master/kosdaq_code.mst.zip", 221),
 }
 LOOKBACK_DAYS = 5
 TOP_N = 10
