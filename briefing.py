@@ -9,6 +9,10 @@ KAKAO_CLIENT_SECRET = os.environ['KAKAO_CLIENT_SECRET']
 KAKAO_REFRESH_TOKEN = os.environ['KAKAO_REFRESH_TOKEN']
 NAVER_CLIENT_ID = os.environ['NAVER_CLIENT_ID']
 NAVER_CLIENT_SECRET = os.environ['NAVER_CLIENT_SECRET']
+# [2026-12-06] 사용자 요청으로 브리핑 일시중단. 워크플로우를 끄면 cron-job.org 호출이
+# 실패해 그쪽 오류메일이 올 수 있어서, 실행은 되되 카톡을 안 보내고 바로 끝나게 함.
+# 재개 = False로 바꾸고 push.
+BRIEFING_PAUSED = True
 UA = {'User-Agent': 'Mozilla/5.0'}
 
 # [2026-07-20] "미국 경제지표" 섹션이 처음부터 날짜가 하드코딩(7/2, 7/14 등)돼 있어서
@@ -149,6 +153,9 @@ def nl(lst, i):
 
 def main():
     print(f"=== 브리핑 {TODAY} ===")
+    if BRIEFING_PAUSED:
+        print("[중단] BRIEFING_PAUSED=True — 브리핑 안 보냄")
+        return
     token = get_access_token()
     fg = get_fear_greed()
     fut = get_night_futures()
