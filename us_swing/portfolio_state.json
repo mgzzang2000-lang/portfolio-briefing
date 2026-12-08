@@ -1,7 +1,7 @@
 {
   "initial_balance": 1974.98,
-  "current_balance": 1801.41,
-  "_last_raw_cash": 1801.41,
+  "current_balance": 1802.93,
+  "_last_raw_cash": 1802.93,
   "pending_cash_deltas": [],
   "positions": {},
   "trade_history": [
@@ -183,10 +183,6 @@
     }
   ],
   "balance_history": [
-    {
-      "date": "09/20",
-      "balance": 1108.98
-    },
     {
       "date": "09/21",
       "balance": 639.28
@@ -422,14 +418,14 @@
     {
       "date": "12/05",
       "balance": 1801.41
+    },
+    {
+      "date": "12/08",
+      "balance": 1802.93
     }
   ],
-  "total_assets": 1801.41,
+  "total_assets": 1802.93,
   "total_assets_history": [
-    {
-      "date": "09/20",
-      "balance": 1811.93
-    },
     {
       "date": "09/21",
       "balance": 1797.54
@@ -665,7 +661,11 @@
     {
       "date": "12/05",
       "balance": 1801.41
+    },
+    {
+      "date": "12/08",
+      "balance": 1802.93
     }
   ],
-  "last_updated": "2026-12-05T07:04:58.561767+09:00"
+  "last_updated": "2026-12-08T11:49:23.082385+09:00"
 }
