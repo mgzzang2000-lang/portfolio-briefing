@@ -1,0 +1,215 @@
+{
+  "date": "20261222",
+  "spy_market_healthy": false,
+  "sector_ranking": [
+    {
+      "sector": "Communication Services",
+      "avg_rel_strength_12w": 0.1561
+    },
+    {
+      "sector": "Health Care",
+      "avg_rel_strength_12w": 0.1383
+    },
+    {
+      "sector": "Consumer Staples",
+      "avg_rel_strength_12w": 0.1336
+    },
+    {
+      "sector": "Utilities",
+      "avg_rel_strength_12w": 0.1263
+    },
+    {
+      "sector": "Real Estate",
+      "avg_rel_strength_12w": 0.1159
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "avg_rel_strength_12w": 0.1047
+    },
+    {
+      "sector": "Industrials",
+      "avg_rel_strength_12w": 0.078
+    },
+    {
+      "sector": "Financials",
+      "avg_rel_strength_12w": 0.0644
+    },
+    {
+      "sector": "Materials",
+      "avg_rel_strength_12w": 0.0381
+    },
+    {
+      "sector": "Energy",
+      "avg_rel_strength_12w": 0.0011
+    },
+    {
+      "sector": "Information Technology",
+      "avg_rel_strength_12w": -0.043
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "REGN",
+      "sector": "Health Care",
+      "price": 1029.95,
+      "rel_strength_12w": 0.44992864942749256,
+      "stage2": true,
+      "atr": 62.1007142857143,
+      "avg_volume": 4014266.9166666665
+    },
+    {
+      "symbol": "IDXX",
+      "sector": "Health Care",
+      "price": 719.28,
+      "rel_strength_12w": 0.43654409834156893,
+      "stage2": true,
+      "atr": 42.00641428571428,
+      "avg_volume": 2759268.0
+    },
+    {
+      "symbol": "BIIB",
+      "sector": "Health Care",
+      "price": 293.05,
+      "rel_strength_12w": 0.38178975409968197,
+      "stage2": true,
+      "atr": 17.91346428571428,
+      "avg_volume": 6327045.666666667
+    },
+    {
+      "symbol": "DLTR",
+      "sector": "Consumer Staples",
+      "price": 145.5,
+      "rel_strength_12w": 0.34627125574615136,
+      "stage2": true,
+      "atr": 11.277385714285714,
+      "avg_volume": 10479710.666666666
+    },
+    {
+      "symbol": "MRNA",
+      "sector": "Health Care",
+      "price": 245.1004,
+      "rel_strength_12w": 0.3389515467676991,
+      "stage2": true,
+      "atr": 43.93522142857143,
+      "avg_volume": 62757975.333333336
+    },
+    {
+      "symbol": "DIS",
+      "sector": "Communication Services",
+      "price": 130.0,
+      "rel_strength_12w": 0.3211574639072521,
+      "stage2": true,
+      "atr": 5.868371428571424,
+      "avg_volume": 48571291.166666664
+    },
+    {
+      "symbol": "EW",
+      "sector": "Health Care",
+      "price": 105.85,
+      "rel_strength_12w": 0.2921177438183038,
+      "stage2": true,
+      "atr": 5.5653571428571444,
+      "avg_volume": 19543341.916666668
+    },
+    {
+      "symbol": "LH",
+      "sector": "Health Care",
+      "price": 380.49,
+      "rel_strength_12w": 0.28241225643937207,
+      "stage2": true,
+      "atr": 17.148571428571422,
+      "avg_volume": 3189076.8333333335
+    },
+    {
+      "symbol": "CRL",
+      "sector": "Health Care",
+      "price": 350.83,
+      "rel_strength_12w": 0.25798387194295747,
+      "stage2": true,
+      "atr": 32.418371428571426,
+      "avg_volume": 4826627.0
+    },
+    {
+      "symbol": "CAH",
+      "sector": "Health Care",
+      "price": 270.18,
+      "rel_strength_12w": 0.23246017114952666,
+      "stage2": true,
+      "atr": 15.214228571428567,
+      "avg_volume": 8276671.083333333
+    },
+    {
+      "symbol": "MCK",
+      "sector": "Health Care",
+      "price": 1059.04,
+      "rel_strength_12w": 0.22275497519594967,
+      "stage2": true,
+      "atr": 58.72540714285718,
+      "avg_volume": 3255703.4166666665
+    },
+    {
+      "symbol": "AMGN",
+      "sector": "Health Care",
+      "price": 470.13,
+      "rel_strength_12w": 0.21547723750305847,
+      "stage2": true,
+      "atr": 26.96274285714286,
+      "avg_volume": 12978477.083333334
+    },
+    {
+      "symbol": "FOXA",
+      "sector": "Communication Services",
+      "price": 71.76,
+      "rel_strength_12w": 0.20123313239360519,
+      "stage2": true,
+      "atr": 4.610564285714285,
+      "avg_volume": 31081104.333333332
+    },
+    {
+      "symbol": "FOX",
+      "sector": "Communication Services",
+      "price": 64.13,
+      "rel_strength_12w": 0.196449789390162,
+      "stage2": true,
+      "atr": 4.040271428571428,
+      "avg_volume": 4750293.666666667
+    },
+    {
+      "symbol": "WAT",
+      "sector": "Health Care",
+      "price": 487.0,
+      "rel_strength_12w": 0.19433376465967944,
+      "stage2": true,
+      "atr": 28.798242857142856,
+      "avg_volume": 4309500.75
+    },
+    {
+      "symbol": "DGX",
+      "sector": "Health Care",
+      "price": 265.12,
+      "rel_strength_12w": 0.1852621362761544,
+      "stage2": true,
+      "atr": 12.588485714285712,
+      "avg_volume": 4577140.583333333
+    },
+    {
+      "symbol": "WELL",
+      "sector": "Real Estate",
+      "price": 258.0,
+      "rel_strength_12w": 0.18203740216546183,
+      "stage2": true,
+      "atr": 11.161150000000001,
+      "avg_volume": 13891866.666666666
+    },
+    {
+      "symbol": "COR",
+      "sector": "Health Care",
+      "price": 350.14,
+      "rel_strength_12w": 0.18197316516854256,
+      "stage2": true,
+      "atr": 19.46569285714285,
+      "avg_volume": 6226754.25
+    }
+  ],
+  "trend_exit_symbols": []
+}
