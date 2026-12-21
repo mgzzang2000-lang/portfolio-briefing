@@ -2019,17 +2019,13 @@
     }
   ],
   "position": null,
-  "last_updated": "2026-12-18T15:29:52.432870+09:00",
+  "last_updated": "2026-12-21T09:00:02.673104+09:00",
   "daily_loss_guard": {
-    "date": "12/18",
+    "date": "12/21",
     "consecutive_losses": 0,
     "notified": false
   },
   "balance_history": [
-    {
-      "date": "09/22",
-      "balance": 381346
-    },
     {
       "date": "09/23",
       "balance": 376517
@@ -2264,6 +2260,10 @@
     },
     {
       "date": "12/18",
+      "balance": 376517
+    },
+    {
+      "date": "12/21",
       "balance": 376517
     }
   ],
