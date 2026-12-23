@@ -1,0 +1,242 @@
+{
+  "date": "20261224",
+  "spy_market_healthy": false,
+  "sector_ranking": [
+    {
+      "sector": "Communication Services",
+      "avg_rel_strength_12w": 0.1706
+    },
+    {
+      "sector": "Health Care",
+      "avg_rel_strength_12w": 0.1484
+    },
+    {
+      "sector": "Consumer Staples",
+      "avg_rel_strength_12w": 0.1448
+    },
+    {
+      "sector": "Utilities",
+      "avg_rel_strength_12w": 0.139
+    },
+    {
+      "sector": "Real Estate",
+      "avg_rel_strength_12w": 0.1293
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "avg_rel_strength_12w": 0.1029
+    },
+    {
+      "sector": "Industrials",
+      "avg_rel_strength_12w": 0.0883
+    },
+    {
+      "sector": "Financials",
+      "avg_rel_strength_12w": 0.072
+    },
+    {
+      "sector": "Materials",
+      "avg_rel_strength_12w": 0.0467
+    },
+    {
+      "sector": "Energy",
+      "avg_rel_strength_12w": 0.0175
+    },
+    {
+      "sector": "Information Technology",
+      "avg_rel_strength_12w": -0.0568
+    }
+  ],
+  "candidates": [
+    {
+      "symbol": "REGN",
+      "sector": "Health Care",
+      "price": 1042.51,
+      "rel_strength_12w": 0.46631652637619414,
+      "stage2": true,
+      "atr": 63.14385714285716,
+      "avg_volume": 4091062.8333333335
+    },
+    {
+      "symbol": "IDXX",
+      "sector": "Health Care",
+      "price": 724.555,
+      "rel_strength_12w": 0.44602392498023824,
+      "stage2": true,
+      "atr": 42.05462857142856,
+      "avg_volume": 2800206.6666666665
+    },
+    {
+      "symbol": "BIIB",
+      "sector": "Health Care",
+      "price": 301.3699,
+      "rel_strength_12w": 0.4189322107053455,
+      "stage2": true,
+      "atr": 17.796121428571425,
+      "avg_volume": 6454404.5
+    },
+    {
+      "symbol": "DIS",
+      "sector": "Communication Services",
+      "price": 134.74,
+      "rel_strength_12w": 0.36684574045085383,
+      "stage2": true,
+      "atr": 6.173371428571426,
+      "avg_volume": 50128622.083333336
+    },
+    {
+      "symbol": "MRNA",
+      "sector": "Health Care",
+      "price": 250.145,
+      "rel_strength_12w": 0.36480476598491096,
+      "stage2": true,
+      "atr": 44.46093571428572,
+      "avg_volume": 63945200.666666664
+    },
+    {
+      "symbol": "DLTR",
+      "sector": "Consumer Staples",
+      "price": 147.49,
+      "rel_strength_12w": 0.3633178566691537,
+      "stage2": true,
+      "atr": 11.23942857142857,
+      "avg_volume": 10664841.333333334
+    },
+    {
+      "symbol": "EW",
+      "sector": "Health Care",
+      "price": 105.624,
+      "rel_strength_12w": 0.28876769428892834,
+      "stage2": true,
+      "atr": 5.6350000000000025,
+      "avg_volume": 20033148.75
+    },
+    {
+      "symbol": "LH",
+      "sector": "Health Care",
+      "price": 379.37,
+      "rel_strength_12w": 0.2780857589619887,
+      "stage2": true,
+      "atr": 16.80928571428571,
+      "avg_volume": 3277984.75
+    },
+    {
+      "symbol": "CAH",
+      "sector": "Health Care",
+      "price": 278.615,
+      "rel_strength_12w": 0.26871126093550735,
+      "stage2": true,
+      "atr": 15.73565714285714,
+      "avg_volume": 8631016.666666666
+    },
+    {
+      "symbol": "CRL",
+      "sector": "Health Care",
+      "price": 351.38,
+      "rel_strength_12w": 0.259183272136289,
+      "stage2": true,
+      "atr": 32.65452142857142,
+      "avg_volume": 4908536.166666667
+    },
+    {
+      "symbol": "MCK",
+      "sector": "Health Care",
+      "price": 1089.21,
+      "rel_strength_12w": 0.25549657927374336,
+      "stage2": true,
+      "atr": 59.72576428571433,
+      "avg_volume": 3357965.5833333335
+    },
+    {
+      "symbol": "OMC",
+      "sector": "Communication Services",
+      "price": 89.175,
+      "rel_strength_12w": 0.2509512274534007,
+      "stage2": true,
+      "atr": 5.390828571428573,
+      "avg_volume": 13278071.75
+    },
+    {
+      "symbol": "ZBH",
+      "sector": "Health Care",
+      "price": 104.87,
+      "rel_strength_12w": 0.23611165972286274,
+      "stage2": true,
+      "atr": 6.866742857142858,
+      "avg_volume": 10535930.583333334
+    },
+    {
+      "symbol": "AMGN",
+      "sector": "Health Care",
+      "price": 473.66,
+      "rel_strength_12w": 0.22353976361431616,
+      "stage2": true,
+      "atr": 27.419885714285716,
+      "avg_volume": 13183889.583333334
+    },
+    {
+      "symbol": "COR",
+      "sector": "Health Care",
+      "price": 362.19,
+      "rel_strength_12w": 0.2202677100115371,
+      "stage2": true,
+      "atr": 20.023549999999997,
+      "avg_volume": 6451074.333333333
+    },
+    {
+      "symbol": "LYV",
+      "sector": "Communication Services",
+      "price": 196.29,
+      "rel_strength_12w": 0.2113835785993361,
+      "stage2": true,
+      "atr": 9.16678571428571,
+      "avg_volume": 12335706.416666666
+    },
+    {
+      "symbol": "FOXA",
+      "sector": "Communication Services",
+      "price": 72.415,
+      "rel_strength_12w": 0.21105424252768956,
+      "stage2": true,
+      "atr": 4.717707142857143,
+      "avg_volume": 31627770.416666668
+    },
+    {
+      "symbol": "FOX",
+      "sector": "Communication Services",
+      "price": 64.78,
+      "rel_strength_12w": 0.20738386708956114,
+      "stage2": true,
+      "atr": 4.1388357142857135,
+      "avg_volume": 4852080.916666667
+    },
+    {
+      "symbol": "DGX",
+      "sector": "Health Care",
+      "price": 269.595,
+      "rel_strength_12w": 0.20374507191223268,
+      "stage2": true,
+      "atr": 12.399199999999999,
+      "avg_volume": 4671764.583333333
+    },
+    {
+      "symbol": "WELL",
+      "sector": "Real Estate",
+      "price": 262.01,
+      "rel_strength_12w": 0.19895161052217536,
+      "stage2": true,
+      "atr": 11.484721428571428,
+      "avg_volume": 14338801.25
+    },
+    {
+      "symbol": "MO",
+      "sector": "Consumer Staples",
+      "price": 77.065,
+      "rel_strength_12w": 0.19256789664809992,
+      "stage2": true,
+      "atr": 4.3564857142857125,
+      "avg_volume": 38490917.583333336
+    }
+  ],
+  "trend_exit_symbols": []
+}
