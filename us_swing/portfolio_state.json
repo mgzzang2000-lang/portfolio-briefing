@@ -184,10 +184,6 @@
   ],
   "balance_history": [
     {
-      "date": "10/09",
-      "balance": 1064.0
-    },
-    {
       "date": "10/10",
       "balance": 1064.0
     },
@@ -422,14 +418,14 @@
     {
       "date": "01/01",
       "balance": 1803.87
+    },
+    {
+      "date": "01/02",
+      "balance": 1803.87
     }
   ],
   "total_assets": 1803.87,
   "total_assets_history": [
-    {
-      "date": "10/09",
-      "balance": 1825.34
-    },
     {
       "date": "10/10",
       "balance": 1820.82
@@ -665,7 +661,11 @@
     {
       "date": "01/01",
       "balance": 1803.87
+    },
+    {
+      "date": "01/02",
+      "balance": 1803.87
     }
   ],
-  "last_updated": "2027-01-01T10:48:40.470712+09:00"
+  "last_updated": "2027-01-02T05:41:49.334727+09:00"
 }
